@@ -1,0 +1,25 @@
+{
+  "name": "still-waters",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A meditative 3D fishing game in the browser (three.js).",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "shots": "node scripts/shots.mjs",
+    "playtest": "node scripts/playtest.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "puppeteer-core": "25.16.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.6"
+  }
+}

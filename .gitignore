@@ -1,0 +1,7 @@
+node_modules/
+dist/
+shots/
+*.log
+.vercel/
+.env*
+CLAUDE.local.md
